@@ -1,19 +1,22 @@
-body{
-  /*Base theme*/
-  margin: 0;
-  background: gray; /*test color*/
-  background-color: #c2f8ff;;
-  color: black;
-  font-family: Verdana;
-  
-  .intro{
-    background: linear-gradient(#fbfffd, #b5fffb);
+/*Base theme*/
+body {
+    margin: 0;
+    background-color: #c2f8ff; /*test color*/
+    color: black;
+    font-family: Verdana;
+}
+
+.intro {
+    /*Rotat text 90 deg and centers text*/
+    writing-mode: vertical-rl;
+    text-align: center;
+
+    background-color: black;
+    color: white;
     width: 250px;
     margin-right: auto;
-    position: fixed;/*makes it stay put*/
+    position: fixed; /*makes it stay put*/
     top: 0;
     left: 0;
-    height: 100vh; /*100% viewport height*/
-  }
-
+    height: 100vh; /*100% viewport height (vh means viewport height, vw viewport width)*/
 }
