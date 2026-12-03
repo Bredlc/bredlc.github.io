@@ -1,24 +1,19 @@
-body
-{
+body{
   /*Base theme*/
+  margin: 0;
   background: gray; /*test color*/
   background-color: #c2f8ff;;
   color: black;
   font-family: Verdana;
   
-  
-  
-  .intro
-  {
+  .intro{
     background: linear-gradient(#fbfffd, #b5fffb);
-    width: 250px;
-    height: 100dvh;
-    position: relative;
-    left: 50%;
-    right: 50%;
-  /*vw means viewport width*/
-    margin-left: -50vw;
-    margin-right: -50vw;
+    width: 300px;
+    margin-right: auto;
+    position: fixed;/*makes it stay put*/
+    top: 0;
+    left: 0;
+    height: 100vh; /*100% viewport height*/
   }
 
 }
