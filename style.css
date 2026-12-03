@@ -8,7 +8,7 @@ body{
   
   .intro{
     background: linear-gradient(#fbfffd, #b5fffb);
-    width: 300px;
+    width: 250px;
     margin-right: auto;
     position: fixed;/*makes it stay put*/
     top: 0;
