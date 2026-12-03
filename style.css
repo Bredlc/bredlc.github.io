@@ -1,1 +1,24 @@
+body
+{
+  /*Base theme*/
+  background: gray; /*test color*/
+  background-color: #c2f8ff;;
+  color: black;
+  font-family: Verdana;
+  
+  
+  
+  .intro
+  {
+    background: linear-gradient(#fbfffd, #b5fffb);
+    width: 250px;
+    height: 100dvh;
+    position: relative;
+    left: 50%;
+    right: 50%;
+  /*vw means viewport width*/
+    margin-left: -50vw;
+    margin-right: -50vw;
+  }
 
+}
