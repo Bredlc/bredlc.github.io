@@ -1,22 +1,59 @@
 /*Base theme*/
 body {
     margin: 0;
-    background-color: #c2f8ff; /*test color*/
+    background-color: #f6feff; /*test color*/
     color: black;
     font-family: Verdana;
 }
 
-.intro {
-    /*Rotat text 90 deg and centers text*/
-    writing-mode: vertical-rl;
-    text-align: center;
+/*Link colors*/
+a {
+    color: #ffd093;
+    text-decoration: none;
+}
+a:hover {
+    color: #ff8c00;
+    text-decoration: underline;
+}
 
+
+/*MAIN INTRO box*/
+.intro-container {
     background-color: black;
     color: white;
-    width: 250px;
+    width: 150px;
     margin-right: auto;
     position: fixed; /*makes it stay put*/
     top: 0;
     left: 0;
     height: 100vh; /*100% viewport height (vh means viewport height, vw viewport width)*/
+}
+
+/*text formats*/
+.sideways-title {
+    writing-mode: vertical-rl; /*makes text vertical*/
+    white-space: nowrap;/*doesnt adapt to screen size*/
+    font-size: 50px;
+    margin: 0;
+    padding: 0;
+}   
+
+.norm-desc {
+    font-size: 1em;
+    text-align: justify;
+    margin: 0;
+    padding: 0;
+}
+
+.smaller-desc {
+    font-size: 0.75em;
+    text-align: justify;
+    margin: 0;
+    padding: 0;
+}
+
+.sideways-kaomoji {
+    margin: 0px 15px;
+    display:inline-block;
+    writing-mode: vertical-rl;
 }
