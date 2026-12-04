@@ -16,9 +16,13 @@ a:hover {
     text-decoration: underline;
 }
 
+/*summary arrow customisation*/
+summary {
+  display: flex;
+}
 
-/*MAIN HEADER (Hi intro) box*/
-.intro-container {
+/*MAIN HEADER (Hi intro sidebar) box*/
+.header-container {
     background-color: black;
     color: #f6feff;
     width: 150px;
@@ -30,15 +34,35 @@ a:hover {
 }
 
 
-/*MAIN CONTENT box*/
-.main-content {
-    margin: 5px;
-    background-color: #f6feff;
-    color: black;
+/*WELCOME MESSAGE box*/
+.welcome-container {
+    margin: 0 5px;
+    background-color: black;
+    color: #f6feff;
     width: calc(100% - 150px); /*subtracts width of main header*/
     margin-left: 150px; /*pushes to right of main header*/
 }
 
+
+/*MAIN CONTENT box*/
+.main-content {
+    margin: 5px;
+}
+
+/*INTRO box*/
+.intro-container {
+    margin: 5px;
+    color: black;
+    width: calc(100% - 150px); /*subtracts width of main header*/
+    margin-left: 150px; /*pushes to right of main header*/
+    display: flex; /*flex lines elements along a direction instead of physically stacking ontop of each other*/
+    align-items: flex-start; /* both start at the top*/
+    gap: 20px; /* space between heading and text*/
+}
+
+.intro-text {
+  flex: 0.25; 
+}
 
 
 /*text and fonts formats*/
