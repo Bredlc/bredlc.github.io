@@ -17,10 +17,10 @@ a:hover {
 }
 
 
-/*MAIN INTRO box*/
+/*MAIN HEADER (Hi intro) box*/
 .intro-container {
     background-color: black;
-    color: white;
+    color: #f6feff;
     width: 150px;
     margin-right: auto;
     position: fixed; /*makes it stay put*/
@@ -29,31 +29,56 @@ a:hover {
     height: 100vh; /*100% viewport height (vh means viewport height, vw viewport width)*/
 }
 
-/*text formats*/
+
+/*MAIN CONTENT box*/
+.main-content {
+    margin: 5px;
+    background-color: #f6feff;
+    color: black;
+    width: calc(100% - 150px); /*subtracts width of main header*/
+    margin-left: 150px; /*pushes to right of main header*/
+}
+
+
+
+/*text and fonts formats*/
+.header-text {
+    font-family: "Monaco", Courier, monospace;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.norm-text {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 15px;
+}
+
+.smaller-text {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 12px;
+}
+
+.norm-title {
+    margin: 5px;
+    padding: 0;
+}   
+
 .sideways-title {
+    font-size: 50px;
     writing-mode: vertical-rl; /*makes text vertical*/
     white-space: nowrap;/*doesnt adapt to screen size*/
-    font-size: 50px;
     margin: 0;
     padding: 0;
 }   
 
 .norm-desc {
-    font-size: 1em;
     text-align: justify;
-    margin: 0;
-    padding: 0;
-}
-
-.smaller-desc {
-    font-size: 0.75em;
-    text-align: justify;
-    margin: 0;
-    padding: 0;
+     margin: 0;
+    padding: 5px;
 }
 
 .sideways-kaomoji {
-    margin: 0px 15px;
+    margin: 0px 15pxs;
     display:inline-block;
     writing-mode: vertical-rl;
 }
