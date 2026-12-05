@@ -49,7 +49,7 @@ a:hover {
 
 /*WELCOME MESSAGE box*/
 .welcome-container {
-    padding: 5px;
+    width: 590px;
     background-color: rgb(255, 194, 141);
     color: #000000;
 }
