@@ -38,37 +38,37 @@ a:hover {
     height: 100vh; /*100% viewport height (vh means viewport height, vw viewport width)*/
 }
 
+/*REST OF WEB PAGE (without intro bar) box*/
+.PRIME-container {
+    color: black;
+    width: calc(100% - 150px); /*subtracts width of main header*/
+    margin-left: 150px; /*pushes to right of main header*/
+    display: flex; /*flex lines elements along a direction instead of physically stacking ontop of each other*/
+
+}
 
 /*WELCOME MESSAGE box*/
 .welcome-container {
-    margin: 0 5px;
     padding: 5px;
     background-color: rgb(255, 194, 141);
     color: #000000;
-    width: calc(100% - 160px); /*subtracts width of main header*/
-    margin-left: 150px; /*pushes to right of main header*/
 }
 
 /*MAIN CONTENT ACCESS POINT (index and intro) box*/
 .desc-container {
-    margin: 5px;
     color: black;
-    width: calc(100% - 720px); /*subtracts width of main header*/
-    margin-left: 150px; /*pushes to right of main header*/
+    width: 590px;
     display: flex; /*flex lines elements along a direction instead of physically stacking ontop of each other*/
     align-items: flex-start; /* both start at the top*/
-    gap: 20px; /* space between heading and text*/
+
 }
 
 /*PORTFOLIO ITEMS display box*/
-.main-container {
-    margin: 5px;
+.display-container {
     color: black;
-    width: 570px;
-    margin-left: 150px; /*pushes to right of main header*/
     display: flex; /*flex lines elements along a direction instead of physically stacking ontop of each other*/
     align-items: flex-start; /* both start at the top*/
-    gap: 20px; /* space between heading and text*/
+
 }
 
 .intro-text {
